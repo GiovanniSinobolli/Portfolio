@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "seed": "node --env-file=.env.local scripts/seed.mjs"
+    "seed": "node --env-file=.env.local scripts/seed.mjs",
+    "seed-resume": "node --env-file=.env.local scripts/seed-resume.mjs",
+    "seed-basic": "node --env-file=.env.local scripts/seed-basic.mjs"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",

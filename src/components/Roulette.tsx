@@ -40,7 +40,11 @@ function Orb({ item, i, n, rot, rx, ry, active, onClick }: OrbProps) {
       onClick={onClick}
       aria-label={item.label}
     >
-      <span className={styles.icon}>{item.icon}</span>
+            {item.icon.startsWith('/') ? (
+        <img src={item.icon} alt="" className={styles.iconImg} />
+      ) : (
+        <span className={styles.icon}>{item.icon}</span>
+      )}
     </motion.button>
   );
 }

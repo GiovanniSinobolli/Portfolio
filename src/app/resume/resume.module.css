@@ -1,0 +1,217 @@
+.message {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #05070d;
+  color: #fff;
+}
+
+.back {
+  position: fixed;
+  top: 1.5rem;
+  left: 1.5rem;
+  z-index: 400;
+  background: rgba(5, 7, 13, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.back:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1b2a4a 0%, #05070d 80%) fixed;
+  color: #fff;
+}
+
+.sheet {
+  width: min(100%, 860px);
+  margin: 0 auto;
+  padding: 5rem 2.5rem 9rem;
+  line-height: 1.55;
+}
+
+.sheet a {
+  color: #9cc4ff;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.2rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.sheet h2 {
+  margin: 2rem 0 0.8rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sheet h3 {
+  margin: 1rem 0 0.15rem;
+  font-size: 1rem;
+}
+
+.sheet ul {
+  margin: 0.3rem 0;
+  padding-left: 1.2rem;
+}
+
+.sheet li {
+  margin-bottom: 0.25rem;
+}
+
+.meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.educationLine {
+  margin: 0.4rem 0;
+  font-weight: 600;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 550;
+}
+
+.fab {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.fabButton {
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 999px;
+  background: #78aaff;
+  color: #05070d;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 24px rgba(120, 170, 255, 0.6);
+}
+
+.fabButton:hover {
+  background: #9cc4ff;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  min-width: 190px;
+  padding: 0.4rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(27, 42, 74, 0.96);
+  backdrop-filter: blur(8px);
+}
+
+.menuItem {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: none;
+  color: #fff;
+  text-align: left;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(5, 7, 13, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.modal {
+  position: relative;
+  width: min(100%, 900px);
+  padding: 2.5rem 1.5rem 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(27, 42, 74, 0.6);
+  color: #fff;
+}
+
+.close {
+  position: absolute;
+  top: 0.8rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  height: 72vh;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid #fff;
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+@media (max-width: 600px) {
+  .sheet {
+    padding: 4.5rem 1.25rem 9rem;
+  }
+}

@@ -87,3 +87,9 @@
   font-size: 0.8rem;
   opacity: 0.5;
 }
+
+.iconImg {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
