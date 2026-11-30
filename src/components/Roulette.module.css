@@ -1,0 +1,89 @@
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background: radial-gradient(circle at center, #1b2a4a 0%, #05070d 80%);
+  color: #fff;
+  overflow: hidden;
+}
+
+.title {
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.ring {
+  position: relative;
+  flex: 0 1 700px;
+  height: 320px;
+}
+
+.orb {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 140px;
+  height: 140px;
+  margin: -70px 0 0 -70px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.25), rgba(80, 120, 200, 0.25));
+  backdrop-filter: blur(6px);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.active {
+  border-color: #fff;
+  box-shadow: 0 0 40px rgba(120, 170, 255, 0.7);
+}
+
+.icon {
+  font-size: 3rem;
+}
+
+.arrow {
+  z-index: 300;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.label {
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  min-height: 2.5rem;
+}
+
+.hint {
+  font-size: 0.8rem;
+  opacity: 0.5;
+}
