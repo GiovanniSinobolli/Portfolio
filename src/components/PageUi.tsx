@@ -14,7 +14,7 @@ export function BackButton({ onBack }: { onBack: () => void }) {
 
   return (
     <button className={styles.back} onClick={onBack}>
-      ← Back
+      Back
     </button>
   );
 }
