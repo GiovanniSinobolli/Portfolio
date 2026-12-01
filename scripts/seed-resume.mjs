@@ -15,7 +15,7 @@ const resume = {
   phone: '+1 (705) 717-9085',
   email: 'sinobolligiovanni45@gmail.com',
   linkedin: 'linkedin.com/in/giovanni-sinobolli-519847282',
-  pdfUrl: '/resume.pdf',
+  pdfUrl: '/gscv.pdf',
   summary:
     "Motivated IT student pursuing a Cloud Computing Ontario College Graduate Certificate (George Brown College), with a Computer Programming diploma (4.0 GPA, Dean's List) and hands-on IT experience maintaining, imaging, and troubleshooting computers, hardware, and networks for a large events company. Proficient in Windows and Microsoft 365 (Outlook, Word, Excel, Teams). Service-oriented, detail-oriented, and quick to learn, with clear written and verbal communication.",
   skills: [

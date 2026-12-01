@@ -30,7 +30,7 @@ export default function Intro() {
             exit={{ opacity: 0 }}
             transition={{ duration: 1.5 }}
           >
-            <img src="/sample.png" alt="Giovanni Sinobolli" className={styles.photo} />
+            <img src="sample.png" alt="Giovanni Sinobolli" className={styles.photo} />
             <motion.h1
               className={styles.welcome}
               initial={{ opacity: 0 }}

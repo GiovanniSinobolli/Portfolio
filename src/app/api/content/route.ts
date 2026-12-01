@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import clientPromise from '@/lib/mongodb';
 
-const ALLOWED = ['socials', 'education'];
+const ALLOWED = ['socials', 'education', 'about', 'interests'];
 
 export async function GET(request: Request) {
   const collection = new URL(request.url).searchParams.get('c') ?? '';

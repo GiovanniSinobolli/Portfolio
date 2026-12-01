@@ -61,14 +61,21 @@
 .arrow {
   z-index: 300;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 56px;
   height: 56px;
+  padding: 0;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.4);
   background: none;
   color: #fff;
-  font-size: 2rem;
   cursor: pointer;
+}
+
+.arrow svg {
+  display: block;
 }
 
 .arrow:hover {
@@ -92,4 +99,5 @@
   width: 70px;
   height: 70px;
   object-fit: contain;
+  filter: invert(1);
 }

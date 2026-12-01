@@ -5,14 +5,13 @@ import { useRouter } from 'next/navigation';
 import Roulette, { RouletteItem } from '@/components/Roulette';
 import type { Project } from '@/types/projects';
 import styles from './projects.module.css';
-
 type Panel = 'about' | 'gallery' | 'unavailable' | null;
 
 const optionItems: RouletteItem[] = [
-  { label: 'Project Link', icon: '🔗' },
-  { label: 'About the Project', icon: '📖' },
-  { label: 'GitHub', icon: '🐙' },
-  { label: 'Gallery', icon: '🖼️' },
+  { label: 'Project Link', icon: '/icons/link.png' },
+  { label: 'About the Project', icon: '/icons/about.png' },
+  { label: 'GitHub', icon: '/icons/github.png' },
+  { label: 'Gallery', icon: '/icons/gallery.png' },
 ];
 
 export default function ProjectsPage() {
@@ -78,7 +77,7 @@ export default function ProjectsPage() {
       case 2:
         openLink(
           selected.githubUrl,
-          "This repository isn't public, or the link hasn't been added yet."
+          "This Project is a work done for a client, so the official repo is to remain private. If the project is a Work In Progress, a public Repo will be deployed as soon as the first significant step is finalized.",
         );
         break;
       case 3:
@@ -117,7 +116,10 @@ export default function ProjectsPage() {
 
       {panel && selected && (
         <div className={styles.overlay} onClick={() => setPanel(null)}>
-          <div className={styles.panel} onClick={(e) => e.stopPropagation()}>
+          <div
+            className={`${styles.panel} ${panel === 'gallery' ? styles.panelWide : ''}`}
+            onClick={(e) => e.stopPropagation()}
+          >
             <button className={styles.close} onClick={() => setPanel(null)} aria-label="Close">
               ✕
             </button>

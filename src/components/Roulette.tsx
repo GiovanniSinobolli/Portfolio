@@ -96,9 +96,16 @@ export default function Roulette({ items, onSelect, title }: Props) {
     >
       {title && <h2 className={styles.title}>{title}</h2>}
 
-      <div className={styles.row}>
-        <button className={styles.arrow} onClick={() => move(-1)} aria-label="Previous">
-          ‹
+            <div className={styles.row}>
+        <button
+          className={styles.arrow}
+          style={{ transform: `translateY(${rx * 0.25}px)` }}
+          onClick={() => move(-1)}
+          aria-label="Previous"
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="15 6 9 12 15 18" />
+          </svg>
         </button>
 
         <div className={styles.ring}>
@@ -117,8 +124,15 @@ export default function Roulette({ items, onSelect, title }: Props) {
           ))}
         </div>
 
-        <button className={styles.arrow} onClick={() => move(1)} aria-label="Next">
-          ›
+        <button
+          className={styles.arrow}
+          style={{ transform: `translateY(${rx * 0.25}px)` }}
+          onClick={() => move(1)}
+          aria-label="Next"
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="9 6 15 12 9 18" />
+          </svg>
         </button>
       </div>
 
