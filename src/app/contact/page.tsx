@@ -3,7 +3,7 @@
 import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
-import { BackButton } from '@/components/pageUi';
+import { BackButton } from '@/components/PageUi';
 import type { Social } from '@/types/content';
 import styles from './contact.module.css';
 

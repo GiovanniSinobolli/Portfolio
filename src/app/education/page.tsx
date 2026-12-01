@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
-import { BackButton, PageMessage } from '@/components/pageUi';
+import { BackButton, PageMessage } from '@/components/PageUi';
 import type { EducationItem } from '@/types/content';
 import styles from './education.module.css';
 

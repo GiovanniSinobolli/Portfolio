@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Roulette, { RouletteItem } from '@/components/Roulette';
-import { BackButton, PageMessage } from '@/components/pageUi';
+import { BackButton, PageMessage } from '@/components/PageUi';
 import type { Social } from '@/types/content';
 
 export default function SocialsPage() {
