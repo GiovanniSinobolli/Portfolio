@@ -5,6 +5,7 @@ export type Project = {
   order: number;
   name: string;
   icon: string;
+  summary: string;
   status: 'live' | 'wip';
   projectUrl?: string;
   githubUrl?: string;

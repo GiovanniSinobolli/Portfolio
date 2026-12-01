@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import Roulette, { RouletteItem } from '@/components/Roulette';
 import type { Project } from '@/types/projects';
 import styles from './projects.module.css';
+import { AnimatePresence, motion } from 'framer-motion';
 type Panel = 'about' | 'gallery' | 'unavailable' | null;
 
 const optionItems: RouletteItem[] = [
@@ -21,6 +22,7 @@ export default function ProjectsPage() {
   const [selected, setSelected] = useState<Project | null>(null);
   const [panel, setPanel] = useState<Panel>(null);
   const [unavailable, setUnavailable] = useState('');
+  const [focusIndex, setFocusIndex] = useState(0);
 
   useEffect(() => {
     fetch('/api/projects')
@@ -88,6 +90,7 @@ export default function ProjectsPage() {
 
   if (error) return <main className={styles.message}>Could not load projects.</main>;
   if (!projects) return <main className={styles.message}>Loading...</main>;
+  const described = selected ?? projects[focusIndex];
 
   return (
     <>
@@ -97,7 +100,13 @@ export default function ProjectsPage() {
 
       {!selected ? (
         <>
-          <Roulette key="projects" title="Projects" items={projectItems} onSelect={onSelectProject} />
+          <Roulette
+            key="projects"
+            title="Projects"
+            items={projectItems}
+            onSelect={onSelectProject}
+            onFocusChange={setFocusIndex}
+          />
           <p className={styles.note}>
             Most of my earlier projects were college assignments. They helped me learn a lot, but I
             can&apos;t share them publicly because they contain sensitive information about me, my
@@ -113,6 +122,21 @@ export default function ProjectsPage() {
           onSelect={onSelectOption}
         />
       )}
+
+      <AnimatePresence mode="wait">
+        {described && (
+          <motion.p
+            key={described.slug}
+            className={styles.description}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.25 }}
+          >
+            {described.summary}
+          </motion.p>
+        )}
+      </AnimatePresence>
 
       {panel && selected && (
         <div className={styles.overlay} onClick={() => setPanel(null)}>

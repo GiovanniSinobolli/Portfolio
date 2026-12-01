@@ -13,6 +13,8 @@ const projects = [
     slug: 'linearq',
     order: 1,
     name: 'LineArq',
+    summary:
+    'Freelance website for a Brazilian architecture company, built with plain HTML, CSS, JavaScript and PHP, in close work with the marketing team to match the brand.',
     icon: '/icons/LOGO1nb.png',
     status: 'live',
     projectUrl: 'https://line.arq.br/',
@@ -29,6 +31,8 @@ const projects = [
     slug: 'ourcalendar',
     order: 2,
     name: 'OurCalendar',
+    summary:
+    'A weekend project to keep my web dev skills sharp: an app that lets couples plan and schedule their future dates.',
     icon: '/icons/projectsGallery/ourcalendarlogo.png',
     status: 'live',
     projectUrl: 'https://our-calendar-app.vercel.app/',
@@ -46,6 +50,8 @@ const projects = [
     slug: 'virtualdyno',
     order: 3,
     name: 'VirtualDyno',
+    summary:
+    'Work in progress: a virtual dyno and tuning dashboard built on a simulated OBD-II interface, with live engine data and editable fuel maps.',
     icon: '/icons/speedo.png',
     status: 'WORK IN PROGRESS',
     about: `A virtual car dyno and tuning dashboard built on a simulated OBD-II interface. It's a work-in-progress web dashboard that connects to an OBD-II emulator, displays live engine data, and lets you run virtual dyno pulls and edit fuel maps for simulated cars like a Honda B16 VTEC and a Chevy LS3.

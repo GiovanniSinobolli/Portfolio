@@ -26,15 +26,44 @@
 
 .note {
   position: fixed;
-  bottom: 1rem;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(90%, 720px);
+  right: 1.5rem;
+  bottom: 1.5rem;
+  width: min(280px, 24vw);
   z-index: 350;
-  text-align: center;
+  margin: 0;
+  text-align: left;
   font-size: 0.75rem;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.55);
+}
+
+.description {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 1.5rem;
+  width: min(90%, 520px);
+  margin: 0 auto;
+  z-index: 350;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 1150px) {
+  .note {
+    position: static;
+    width: auto;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 2rem;
+    text-align: center;
+  }
+
+  .description {
+    width: min(90%, 640px);
+  }
 }
 
 .overlay {

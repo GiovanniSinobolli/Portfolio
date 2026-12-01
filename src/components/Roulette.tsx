@@ -10,6 +10,7 @@ type Props = {
   items: RouletteItem[];
   onSelect: (item: RouletteItem) => void;
   title?: string;
+  onFocusChange?: (index: number) => void;
 };
 
 type OrbProps = {
@@ -49,7 +50,7 @@ function Orb({ item, i, n, rot, rx, ry, active, onClick }: OrbProps) {
   );
 }
 
-export default function Roulette({ items, onSelect, title }: Props) {
+export default function Roulette({ items, onSelect, title, onFocusChange }: Props) {
   const n = items.length;
   const [step, setStep] = useState(0);
   const [rx, setRx] = useState(300);
@@ -86,6 +87,10 @@ export default function Roulette({ items, onSelect, title }: Props) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [index, items, onSelect]);
+    
+  useEffect(() => {
+    onFocusChange?.(index);
+  }, [index, onFocusChange]);
 
   return (
     <motion.main
