@@ -54,6 +54,7 @@ const projects = [
     'Work in progress: a virtual dyno and tuning dashboard built on a simulated OBD-II interface, with live engine data and editable fuel maps.',
     icon: '/icons/speedo.png',
     status: 'WORK IN PROGRESS',
+    githubUrl: "https://github.com/GiovanniSinobolli/virtual-dyno",
     about: `A virtual car dyno and tuning dashboard built on a simulated OBD-II interface. It's a work-in-progress web dashboard that connects to an OBD-II emulator, displays live engine data, and lets you run virtual dyno pulls and edit fuel maps for simulated cars like a Honda B16 VTEC and a Chevy LS3.
 
 Planned features:
